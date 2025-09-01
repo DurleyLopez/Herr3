@@ -1,0 +1,16 @@
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\bin\Debug\PRACTICA_AEAE 2.exe.config
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\bin\Debug\PRACTICA_AEAE 2.exe
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\bin\Debug\PRACTICA_AEAE 2.pdb
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE 2.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.FrmLogin.resources
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.Properties.Resources.resources
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE 2.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE 2.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE 2.exe
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE 2.pdb
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE 2.exe.config
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.Inicio.resources
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.UserControlClientes.resources
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.UserControlInicio.resources
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.UserControlProductos.resources
+C:\Users\USER\source\repos\PRACTICA_AEAE 2\obj\Debug\PRACTICA_AEAE_2.UserControlSeguridad.resources
